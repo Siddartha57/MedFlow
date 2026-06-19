@@ -1,0 +1,6 @@
+Alembic migrations for MedFlow backend.
+
+Run from the repository root:
+
+    .\.venv\Scripts\python.exe -m alembic -c backend\alembic.ini upgrade head
+

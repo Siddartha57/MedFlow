@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+email-validator
+sqlalchemy
+alembic
+psycopg[binary]
+python-jose[cryptography]
+passlib
+python-multipart
+reportlab
+langchain
+langgraph
+openai
+pytest
+httpx
